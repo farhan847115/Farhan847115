@@ -1,20 +1,12 @@
-<h2 align="center"> Welcome to my Github page!</h2>
+### Hi, I'm [Your Full Name] 👋
+**B.Tech in Computer Science & Engineering graduate (CGPA: 9.33/10) | AI & Machine Learning Researcher**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=farhan847115&show_icons=true&locale=en" alt="farhan847115" />
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhan847115&layout=compact&hide_border=true&&langs_count=10&show_icons=true&theme=transparent" />
-</p>
--------------------------------------------------------------------------------------------------------------------------------------------------------------
+I focus on building  machine learning, computer vision, and intelligent systems, bridging theoretical algorithms with real-world scientific and engineering applications.
 
-<img align="right" src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif" alt="Coder GIF" width="420" height="330">
-
-
-
-### Hi there, I am Farhan Ahmad👋 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70">  
-[![Linkedin Badge](https://img.shields.io/badge/-farhanAhmad-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/farhan121/)](https://www.linkedin.com/in/farhan121/)
-[![Gmail Badge](https://img.shields.io/badge/-azaji0118@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:azaji0118@gmail.com)](mailto:azaji0118@gmail.com) 
-
-- 🎯 Portfolio website: [Portfolio](https://farhanu.netlify.app)
-- ⚡ Fun fact: The first rule of programming- if it works, don’t touch it.🤓
+- 🔭 **Research Experience:** Former Research Trainee/Intern at **ISRO-Indian Space Research Organization, Department of Space Government of India**
+- 📄 **Publications:** Author of **6 research papers** in AI, Machine Learning, and Applied Computing
+- 🎯 **Research Interests:** Deep Learning, Computer Vision, Applied Machine Learning, Scientific Modeling, Trustworthy AI
+- 📫 **Contact:** [azaji4cam@gmail.com](mailto:azaji4cam@gmail.com) | [LinkedIn](https://linkedin.com/in/farhan121) | 
 
 
 💻 **Things I love/Interested**
